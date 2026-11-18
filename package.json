@@ -1,0 +1,34 @@
+{
+	"name": "onque-calltime",
+	"version": "1.0.0",
+	"description": "Bitfocus Companion module for the OnQue CallTime stage timer",
+	"main": "src/main.js",
+	"type": "module",
+	"scripts": {
+		"format": "prettier -w .",
+		"lint:raw": "eslint",
+		"lint": "run lint:raw .",
+		"test": "node test/smoke.js && node test/connection.js",
+		"check": "companion-module-check",
+		"package": "companion-module-build"
+	},
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/bitfocus/companion-module-onque-calltime.git"
+	},
+	"engines": {
+		"node": "^22.20",
+		"yarn": "^4"
+	},
+	"dependencies": {
+		"@companion-module/base": "~2.0.4"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^3.2.1",
+		"eslint": "^10.15.0",
+		"prettier": "^3.10.1"
+	},
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"packageManager": "yarn@4.18.1"
+}

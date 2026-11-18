@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "onque-calltime",
+	"name": "OnQue CallTime",
+	"shortname": "calltime",
+	"description": "Control the OnQue CallTime stage timer: start, pause, reset, set and adjust time, flash messages and blackout.",
+	"version": "0.0.0",
+	"isPrerelease": false,
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-onque-calltime.git",
+	"bugs": "https://github.com/bitfocus/companion-module-onque-calltime/issues",
+	"maintainers": [
+		{
+			"name": "OnQue"
+		}
+	],
+	"runtime": {
+		"type": "node22",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "OnQue",
+	"products": ["CallTime"],
+	"keywords": ["timer", "countdown", "stage timer", "speaker timer", "clock", "presenter", "confidence monitor"]
+}
